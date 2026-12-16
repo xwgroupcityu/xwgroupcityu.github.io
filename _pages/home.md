@@ -6,9 +6,9 @@ sitemap: false
 permalink: "/"
 ---
 
-我们是上海交通大学大气环境与气候模拟实验室，致力于利用数值模拟和人工智能方法，结合地面、海洋、航空观测和卫星遥感等多源数据，研究人类活动、生物圈过程、大气化学成分、空气污染与气候之间的复杂相互作用，并为大气环境评估与预测、以及低碳可持续发展提科学方案。
+我们是上海交通大学大气环境与气候模拟实验室，致力于利用数值模拟和人工智能方法，结合地面、海洋、航空观测和卫星遥感等多源数据，研究人类活动、陆地和海洋过程、大气化学成分、空气污染与气候之间的复杂相互作用，并为大气环境评估与预测、以及可持续发展提科学方案。
 
-We are the Atmospheric Environment and Climate Modeling Group at Shanghai Jiao Tong University. We use numerical and AI models with field and satellite observations to study the complex interactions between human activities, biological processes, atmospheric chemical compositions, air pollution, and the climate. 
+We are the Atmospheric Environment and Climate Modeling Group at Shanghai Jiao Tong University. We use numerical and AI models with field and satellite observations to study the complex interactions between human activities, land and ocean processes, atmospheric chemical compositions, air pollution, and the climate. 
 
 
 <div markdown="0" id="carousel" class="carousel slide" data-ride="carousel" data-interval="5000" data-pause="hover" >
@@ -25,19 +25,19 @@ We are the Atmospheric Environment and Climate Modeling Group at Shanghai Jiao T
     <div class="carousel-inner" markdown="0">
 
         <div class="item active">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/dbrc.jpg" alt="Slide 1" />
+            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/cloudsoa.jpg" alt="Slide 1" />
         </div>
         <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/ClSOA.jpg" alt="Slide 2" />
+            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/dbrc.jpg" alt="Slide 2" />
         </div>
         <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/coarsePM.jpg" alt="Slide 3" />
+            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/ClSOA.jpg" alt="Slide 3" />
         </div>
         <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/nitpho.jpg" alt="Slide 4" />
+            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/coarsePM.jpg" alt="Slide 4" />
         </div>
         <div class="item">
-            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/dustcl.jpg" alt="Slide 5" />
+            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/nitpho.jpg" alt="Slide 5" />
         </div>
 
     </div>

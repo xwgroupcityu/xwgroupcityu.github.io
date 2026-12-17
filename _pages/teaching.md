@@ -13,12 +13,13 @@ Course catalogue and syllabus for School of Energy and Environment at City Unive
 {% endcomment %}
 
 ----
-### GEOS2200J 气候变化的科学基础 Fundamentals of Climate Change Science 
-浦江国际学院本科生通识课（英文）Undergraduate course in Global College
+### 气候变化的科学基础 Fundamentals of Climate Change Science 
+GEOS2200J 浦江国际学院本科生通识课（英文）Undergraduate course in Global College
+ENVR6156 中英国际低碳学院研究生专业基础课（英文）Master course in China-UK Low Carbon College
 
-全球气候变化是人类面临的严峻挑战，作为复杂的地球系统科学问题，其成因与影响远非碳排放和气候变暖所能概括。本课程将重点介绍大气科学基本原理以及自然过程与人类活动的交互过程。通过结合经典理论和近年最新科学进展，本课程旨在培养学生严谨的逻辑思维与系统性分析能力，同时激发其在地球科学领域的兴趣和跨学科创新思维。
+全球气候变化是人类面临的严峻挑战，作为复杂的地球系统科学问题，其成因与影响远非碳排放和气候变暖所能概括。本课程将重点介绍大气科学基本原理以及自然过程与人类活动的交互过程。通过结合经典理论和近年最新科学进展，本课程旨在培养学生严谨的逻辑思维与系统性分析能力，同时激发其在地球科学领域的兴趣和跨学科创新思维。本课程针对两个学院的各自学生群体开设不同等级的课程内容。其中，GEOS2200J面向机械、电子、计算机等工科专业本科生，侧重地球科学基础、气候科学原理的普及，及其引发的相关问题的思考；ENVR6156面向环境和能源专业研究生，侧重对气候变化相关基础科学的系统梳理和未来解决方案的探讨。
 
-Global climate change represents one of the most critical challenges confronting human society. As a complex Earth system science issue, its causes and impacts extend far beyond the simplistic dimensions of carbon emissions and global warming. This course introduces fundamental principles of atmospheric science and the interactive mechanisms between natural processes and human activities.Integrating the latest scientific findings, the course aims to cultivate logical thinking among students, and stimulate their interests and interdisciplinary innovations for sustainable development.
+Global climate change represents one of the most critical challenges confronting human society. As a complex Earth system science issue, its causes and impacts extend far beyond the simplistic dimensions of carbon emissions and global warming. This course introduces fundamental principles of atmospheric science and the interactive mechanisms between natural processes and human activities.Integrating the latest scientific findings, the course aims to cultivate logical thinking among students, and stimulate their interests and interdisciplinary innovations for sustainable development. The course have different versions for undergraduate and graduate students from different background.
 
 <br/>
 <br/>
